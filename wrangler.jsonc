@@ -8,7 +8,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cmail",
-  "main": "src/worker.ts",
+  "main": "worker.js",
   "compatibility_date": "2024-11-01",
   "workers_dev": true,
 
@@ -20,7 +20,7 @@
     {
       "binding": "DB",
       "database_name": "cmail-db",
-      "database_id": "REPLACE_WITH_D1_ID"
+      "database_id": "141881a9-01e4-429c-990b-c4c39aad5b2f"
     }
   ],
 
